@@ -9,7 +9,7 @@
     </value>
 </Operation>
 
-<!-- Automated crafting, keeping the drone research the assembler needed -->
+<!-- Keeps the drone research the assembler needed -->
 <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/ThingDef[defName="VFEFactory_DroneAutofactory"]/researchPrerequisites</xpath>

@@ -13,7 +13,6 @@
     <li>/</li>
     <li>Common</li>
 
-    <!-- General -->
     <li IfModActive="vanillaexpanded.vfefactory">Common/Mods and Shit/VFE Factory</li>
     <li IfModActive="dankpyon.medieval.overhaul">Common/Mods and Shit/Medieval Overhaul</li>
     <li IfModActive="vanillaquestsexpanded.dronefactory">Common/Mods and Shit/VQE Drone Factory</li>
