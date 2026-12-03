@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-	<!-- First stage: Fabrication only -->
-
 	<ResearchProjectDef>
 		<defName>Ferny_AutomatedSmelter</defName>
 		<label>Automated extraction</label>
@@ -44,8 +42,6 @@
 			<li>Fabrication</li>
 		</prerequisites>
 	</ResearchProjectDef>
-
-	<!-- Second stage: Fabrication and Conveyor belts -->
 
 	<ResearchProjectDef>
 		<defName>Ferny_ConveyorOven</defName>
